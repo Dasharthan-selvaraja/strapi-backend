@@ -1,0 +1,31 @@
+{
+  "kind": "collectionType",
+  "collectionName": "easyfolios",
+  "info": {
+    "singularName": "easyfolio",
+    "pluralName": "easyfolios",
+    "displayName": "easyfolio"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "image": {
+      "type": "string"
+    },
+    "type_car": {
+      "type": "string"
+    },
+    "car_image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  }
+}
