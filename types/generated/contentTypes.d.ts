@@ -624,6 +624,7 @@ export interface ApiEasyfolioEasyfolio extends Struct.CollectionTypeSchema {
     draftAndPublish: true;
   };
   attributes: {
+    Car: Schema.Attribute.Media<'images' | 'files' | 'videos' | 'audios'>;
     car_image: Schema.Attribute.Media<'images' | 'files' | 'videos' | 'audios'>;
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
